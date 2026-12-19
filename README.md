@@ -9,7 +9,7 @@ shares, sectors, gaps and earnings days. It is the stock-market sibling of
 [Dojix](https://github.com/djctwo/dojix), the forex journal, and shares its analytics
 engine.
 
-> Free and open source (GPL-3.0) · native macOS app · **Windows version coming soon.**
+> Free and open source (GPL-3.0) · native macOS app · **Want it on Windows? [Open an issue](https://github.com/djctwo/greenwick/issues) and ask.**
 
 Created by [Douglas Cleary](https://github.com/djctwo).
 
